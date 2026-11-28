@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- EDIT: title (aim ≤60 chars) and description (aim ≤160 chars). -->
+<title>Tabish Khan | SEO Specialist &amp; Consultant</title>
+<meta name="description" content="Tabish Khan is an SEO Specialist offering technical SEO, on-page and content SEO, and AI search (GEO) optimisation to grow qualified organic enquiries.">
+<link rel="canonical" href="https://[ADD-YOUR-DOMAIN]/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#101C2C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tabish Khan | SEO Specialist &amp; Consultant">
+<meta property="og:description" content="Technical SEO, content SEO, SEO strategy and AI search optimisation for businesses that want qualified organic enquiries.">
+<meta property="og:url" content="https://[ADD-YOUR-DOMAIN]/">
+<meta property="og:image" content="https://[ADD-YOUR-DOMAIN]/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tabish Khan | SEO Specialist &amp; Consultant">
+<meta name="twitter:description" content="Technical SEO, content SEO, SEO strategy and AI search optimisation.">
+<!-- Person schema: only verified facts. Add "sameAs" (LinkedIn etc.) once you confirm the URLs. -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Tabish Khan","jobTitle":"SEO Specialist","url":"https://[ADD-YOUR-DOMAIN]/"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ===== DESIGN TOKENS: edit colours and fonts here ===== */
+:root{
+  --navy:#101C2C; --white:#FFFFFF; --bg:#EAF0F5; --teal:#16A085;
+  --text:#263445; --muted:#5A6A80; --line:#D3DEE8; --teal-ink:#0E7A66;
+  --surface:#FFFFFF; --head:var(--navy);
+  --font-head:'Manrope',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+  --max:1120px; color-scheme:light;
+  /* Shared tokens. Note: CSS variables cannot be used inside @media queries. Breakpoints used: 1000px (timeline), 860px (tablet/mobile), 560px (small mobile). */
+  --radius:10px; --radius-lg:16px; --shadow-sm:0 1px 2px rgba(16,28,44,.06); --shadow-md:0 12px 28px rgba(16,28,44,.12);
+  --ease:cubic-bezier(.2,.7,.2,1); --t:.22s; --space-1:8px; --space-2:16px; --space-3:24px; --space-4:40px; --space-5:64px;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0B1522; --surface:#101C2C; --text:#D5DEE8; --muted:#94A3B8; --line:#24344A; --head:#FFFFFF; --teal-ink:#3FD1B4; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B1522; --surface:#101C2C; --text:#D5DEE8; --muted:#94A3B8; --line:#24344A; --head:#FFFFFF; --teal-ink:#3FD1B4; color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.7 var(--font-body)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:30}
+h1,h2,h3{font-family:var(--font-head);color:var(--head);line-height:1.15;margin:0 0 .6em;letter-spacing:-.02em}
+h1{font-size:clamp(2.3rem,5.4vw,3.9rem);font-weight:800}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:700}
+h3{font-size:1.15rem;font-weight:700;letter-spacing:-.01em}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--teal-ink)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.alt{background:var(--surface)}
+.muted{color:var(--muted)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--teal);color:var(--navy);padding:8px 14px;z-index:50}
+.skip:focus{left:8px}
+/* nav */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--navy)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{font:800 1.1rem var(--font-head);color:#fff;text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul a{color:#C9D5E2;text-decoration:none;font-size:.92rem;font-weight:500}
+nav ul a:hover{color:#fff}
+.btn{display:inline-block;background:var(--teal);color:var(--navy);font:700 .98rem var(--font-head);padding:13px 22px;border-radius:8px;text-decoration:none;border:2px solid var(--teal);cursor:pointer}
+.btn:hover{background:var(--teal-ink);border-color:var(--teal-ink)}
+.btn.ghost{background:transparent;color:var(--head);border-color:var(--head)}
+.btn.ghost:hover{background:var(--head);color:var(--surface)}
+.menu{display:none;background:none;border:1px solid #3A4B62;color:#fff;border-radius:8px;padding:8px 12px;font:600 .9rem var(--font-body)}
+/* hero */
+.hero{position:relative;background:var(--navy);padding:clamp(72px,10vw,120px) 0 clamp(104px,12vw,148px);min-height:min(100svh,880px);display:flex;align-items:center;text-align:center;overflow:hidden}
+.hero .wrap{width:100%;display:flex;flex-direction:column;align-items:center}
+.hero h1,.hero p{color:#fff}
+.avail{display:inline-flex;align-items:center;gap:8px;font:600 .9rem var(--font-body);color:#C9D5E2;border:1px solid #3A4B62;border-radius:999px;padding:6px 14px;margin:0 0 var(--space-2)}
+.avail::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.avail[hidden]{display:none}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;margin:0 0 var(--space-3);padding:9px 18px;border:1px solid #3A4B62;border-radius:999px;font:700 clamp(.7rem,1.7vw,.82rem)/1.35 var(--font-head);letter-spacing:.12em;text-transform:uppercase;color:#C9D5E2}
+.eyebrow::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.hero h1{max-width:min(100%,17.5em);font-size:clamp(2rem,5.2vw,3.75rem);line-height:1.1;margin:0 0 var(--space-3)}
+.hl{color:var(--teal)}
+.hero .lead{max-width:44rem;margin:0 0 var(--space-4);font-size:clamp(1.02rem,1.8vw,1.2rem);color:#C9D5E2}
+.specs{list-style:none;margin:0 0 var(--space-4);padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.specs li{position:relative;padding:9px 18px 9px 40px;border:1px solid #2C3E56;border-radius:999px;background:rgba(255,255,255,.04);color:#fff;font-weight:500;font-size:.95rem;line-height:1.4}
+.specs li::before{content:"";position:absolute;left:17px;top:calc(50% - 5px);width:11px;height:6px;border-left:2.5px solid var(--teal);border-bottom:2.5px solid var(--teal);transform:rotate(-45deg)}
+.cta-row{display:flex;justify-content:center;gap:var(--space-2);flex-wrap:wrap}
+.hero .btn{padding:15px 30px;font-size:1rem}
+.hero .btn.ghost{color:#fff;border-color:#4A5D77}
+.hero .btn.ghost:hover{background:#fff;color:var(--navy)}
+.scroll{position:absolute;left:0;right:0;bottom:24px;margin-inline:auto;width:max-content;display:grid;justify-items:center;gap:4px;padding:8px 12px;color:#9FB0C3;text-decoration:none;font:700 .72rem var(--font-head);letter-spacing:.14em;text-transform:uppercase;transition:color var(--t)}
+.scroll:hover{color:#fff}
+.scroll svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;animation:nudge 2s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(6px)}}
+@media (max-width:860px){.hero{min-height:0;padding:64px 0 120px}}
+@media (max-width:560px){.hero .cta-row{width:100%;flex-direction:column;align-items:center}.hero .btn{width:100%;max-width:340px;text-align:center}}
+/* grids */
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:26px}
+.alt .card{background:var(--bg)}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+.about{display:grid;grid-template-columns:.7fr 1.3fr;gap:56px;align-items:start}
+.ph{border:2px dashed #9FB0C3;border-radius:10px;display:grid;place-items:center;text-align:center;padding:20px;color:var(--muted);font-size:.9rem;background:repeating-linear-gradient(135deg,transparent 0 12px,rgba(100,116,139,.07) 12px 24px)}
+.ph img{max-width:100%;border-radius:8px;display:block}
+.portrait{aspect-ratio:4/5}
+.todo{background:rgba(22,160,133,.14);border-radius:4px;padding:0 5px;font-weight:600}
+#about{border-top:4px solid var(--teal)}
+.about .portrait{position:sticky;top:104px}
+.sub{font:600 1.2rem/1.4 var(--font-head);color:var(--teal-ink);margin:-.2em 0 1.5em;max-width:40ch}
+.philosophy{margin:1.8em 0;padding:22px 26px;border-left:4px solid var(--teal);background:var(--bg);border-radius:0 10px 10px 0;font:700 1.3rem/1.4 var(--font-head);color:var(--head);max-width:60ch}
+.philosophy small{display:block;font:500 .88rem var(--font-body);color:var(--muted);margin-top:8px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px 28px;margin:30px 0 0;padding-top:24px;border-top:1px solid var(--line)}
+.facts dt{font:700 .88rem var(--font-head);color:var(--head)}
+.facts dd{margin:2px 0 0;color:var(--muted);font-size:.95rem}
+@media (max-width:860px){.about .portrait{position:static;max-width:340px}}
+h4{font:700 1.2rem/1.25 var(--font-head);color:var(--head);margin:0 0 4px;letter-spacing:-.01em}
+.xcard,.tcard,.pcard{transition:transform .2s,border-color .2s,box-shadow .2s}
+.xcard:hover,.tcard:hover,.pcard:hover{transform:translateY(-3px);border-color:var(--teal);box-shadow:0 12px 28px rgba(16,28,44,.1)}
+.ico{display:grid;place-items:center;width:46px;height:46px;border-radius:10px;border:1.5px solid var(--teal);margin-bottom:16px}
+.ico svg,.logo svg{width:24px;height:24px;fill:none;stroke:var(--teal-ink);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.xcard ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.xcard li{color:var(--muted);font-size:.96rem;padding-left:16px;position:relative}
+.xcard li::before{content:"";position:absolute;left:0;top:.8em;width:7px;height:2px;background:var(--teal)}
+.xcard .xnote{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:.88rem}
+.cathead{margin:44px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.catblock:first-child .cathead{margin-top:28px}
+.pcard{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.pcard .thumb{aspect-ratio:16/10;border:0;border-bottom:2px solid var(--teal);border-radius:0;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.pbody{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
+.pbody p{margin:0 0 14px;color:var(--muted);font-size:.97rem}
+.pbody p.ind,.dhead .ind{color:var(--teal-ink);font-weight:600;font-size:.9rem}
+.pbody .btn{margin-top:auto;align-self:flex-start}
+dialog{width:min(940px,94vw);max-height:90vh;border:0;border-radius:14px;padding:0;background:var(--surface);color:var(--text);overflow:auto}
+dialog::backdrop{background:rgba(11,21,34,.72)}
+.dhead{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;gap:16px;align-items:flex-start;padding:26px 32px 20px;background:var(--navy)}
+.dhead h2{color:#fff;font-size:1.7rem;margin:.3em 0 .1em}
+.dhead .badge{color:#5EE0C7;border-color:#5EE0C7;margin:0}
+.dhead .ind{margin:0;color:#9FB0C3}
+.dclose{background:none;border:1px solid #4A5D77;color:#fff;border-radius:8px;padding:8px 14px;font:600 .9rem var(--font-body);cursor:pointer}
+.dbody{padding:8px 32px 36px}
+.dsec{padding:26px 0;border-bottom:1px solid var(--line)}
+.dsec:last-child{border:0}
+.dsec h3{font-size:1.05rem;color:var(--teal-ink)}
+.dsec p{max-width:none}
+.rl{margin:0}.rl dt{font:700 .92rem var(--font-head);color:var(--head);margin-top:14px}.rl dd{margin:2px 0 0;color:var(--muted)}
+.note{padding:10px 14px;background:rgba(22,160,133,.12);border-radius:8px;font-weight:600;font-size:.93rem}
+.evgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.ev{margin:0}.ev .ph{width:100%}.ev .ph img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+.ev figcaption{font-size:.85rem;color:var(--muted);margin-top:8px}
+.tgrid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.logo{height:46px;display:flex;align-items:center;margin-bottom:12px}
+.logo img{max-height:40px;max-width:150px}
+.logo svg{width:34px;height:34px}
+.tl{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+.tl li{position:relative;padding-top:78px}
+.tl li::before{content:"";position:absolute;top:27px;left:68px;right:-16px;height:2px;background:var(--line)}
+.tl li:last-child::before{display:none}
+.ico2{position:absolute;top:0;left:0;width:56px;height:56px;border-radius:50%;background:var(--surface);border:2px solid var(--teal);display:grid;place-items:center}
+.ico2 svg{width:24px;height:24px;fill:none;stroke:var(--teal-ink);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.stepno{display:block;font:800 .8rem var(--font-head);letter-spacing:.08em;text-transform:uppercase;color:var(--teal-ink);margin-bottom:6px}
+.tl h3{font-size:1.05rem;margin-bottom:.4em}
+.tl p{margin:0;color:var(--muted);font-size:.95rem}
+.apx{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.aleft{position:sticky;top:104px}
+.pgrid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pc{padding:20px 22px}
+.pc .ico{width:40px;height:40px;margin:0}
+.pc h3{font-size:1rem;margin:14px 0 6px}
+.pc p{font-size:.92rem}
+.closing{border-left:4px solid var(--teal);padding-left:18px;font:600 1.05rem/1.55 var(--font-head);color:var(--head);margin-top:28px}
+.contact{position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(135deg,#000,transparent 70%);mask-image:linear-gradient(135deg,#000,transparent 70%);pointer-events:none}
+.contact .wrap{position:relative}
+.links li{color:#fff;display:grid;gap:2px;margin-bottom:16px}
+.links .lbl{font:700 .78rem var(--font-head);letter-spacing:.06em;text-transform:uppercase;color:#9FB0C3}
+.links a{font-weight:600}
+.contact .todo{color:#fff}
+.contact p.fe{color:#FFB4B4;font-size:.86rem;margin:6px 0 0}
+.fe:empty,.fstatus:empty{display:none}
+.contact p.hint{color:#B5C3D3}
+input[aria-invalid="true"],textarea[aria-invalid="true"],select[aria-invalid="true"]{border-color:#F08A8A}
+option{color:#111;background:#fff}
+.fstatus{border-radius:8px;padding:12px 16px;font-weight:500;font-size:.95rem;color:#fff;background:rgba(255,255,255,.08)}
+.fstatus.success{background:rgba(22,160,133,.22);border:1px solid var(--teal)}
+.fstatus.error{background:rgba(240,138,138,.16);border:1px solid #F08A8A}
+.btn[disabled]{opacity:.6;cursor:wait}
+footer .fgrid{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between;align-items:flex-start}
+footer p{margin:6px 0 0}
+footer strong{color:#fff;font-family:var(--font-head)}
+footer nav{display:block;min-height:0}
+footer ul,footer nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px;position:static;flex-direction:row;background:none;border:0}
+footer a,footer nav ul a{color:#C9D5E2;text-decoration:none;font-size:.9rem}
+footer a:hover{color:#fff;text-decoration:underline}
+@media (max-width:1000px){
+  .tl{grid-template-columns:1fr;gap:0;margin-top:36px}
+  .tl li{padding:0 0 32px 80px;min-height:56px}
+  .tl li::before{top:60px;bottom:4px;left:27px;right:auto;width:2px;height:auto}
+  .tl li:last-child{padding-bottom:0}
+}
+@media (max-width:860px){.apx{grid-template-columns:1fr;gap:32px}.aleft{position:static}}
+@media (max-width:560px){.pgrid2{grid-template-columns:1fr}}
+/* ===== UPGRADE LAYER: shared tokens in use, motion, interaction states ===== */
+[hidden]{display:none!important}
+html:has(dialog[open]){overflow:hidden}
+section{padding:clamp(64px,9vw,104px) 0}
+header{transition:box-shadow var(--t)}
+header.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.28)}
+nav ul a{position:relative;padding:12px 2px;transition:color var(--t)}
+nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;background:var(--teal);transform:scaleX(0);transform-origin:left;transition:transform var(--t) var(--ease)}
+nav ul a:hover::after,nav ul a[aria-current]::after{transform:scaleX(1)}
+nav ul a[aria-current]{color:#fff}
+footer nav ul a::after{display:none}
+.btn{border-radius:var(--radius);transition:background var(--t),border-color var(--t),color var(--t),transform var(--t),box-shadow var(--t)}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);color:#fff}
+.btn:active{transform:none;box-shadow:none}
+.hero .btn:focus-visible{outline-color:#fff}
+.btn[disabled]::after{content:"";display:inline-block;width:.9em;height:.9em;margin-left:.6em;border:2px solid currentColor;border-top-color:transparent;border-radius:50%;animation:spin .7s linear infinite;vertical-align:-.1em}
+.card{border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+.xcard:hover,.tcard:hover,.pcard:hover{box-shadow:var(--shadow-md)}
+.ico svg,.logo img,.logo svg{transition:transform var(--t) var(--ease)}
+.xcard:hover .ico svg,.tcard:hover .logo svg,.tcard:hover .logo img{transform:translateY(-2px)}
+.links a,footer a{transition:color var(--t)}
+.links a:hover{color:#5EE0C7}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+.hx{animation:rise .7s var(--ease) both;animation-delay:calc(var(--i,0)*90ms)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:calc(var(--i,0)*80ms)}
+.rv.in{opacity:1;transform:none}
+@media (max-width:860px){
+  nav ul{display:flex;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility 0s .2s}
+  nav ul.open{visibility:visible;opacity:1;transform:none;transition:opacity .2s,transform .2s}
+  footer nav ul{visibility:visible;opacity:1;transform:none;transition:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}}
+/* cases */
+.case{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-bottom:22px}
+.badge{display:inline-block;font:700 .8rem var(--font-head);padding:4px 10px;border-radius:999px;border:1.5px solid var(--teal-ink);color:var(--teal-ink);margin-bottom:12px}
+.case dl{margin:0}.case dt{font:700 .9rem var(--font-head);color:var(--head);margin-top:14px}
+.case dd{margin:2px 0 0;color:var(--muted);font-size:.97rem}
+.case .ph{min-height:260px;height:100%}
+/* tools + process */
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:0 0 26px}
+.chips li{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 14px;font-weight:500;font-size:.95rem}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s;border-left:3px solid var(--teal)}
+.steps li{counter-increment:s;padding:0 0 30px 30px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:-17px;top:0;width:31px;height:31px;border-radius:50%;background:var(--navy);color:#fff;font:700 .9rem/31px var(--font-head);text-align:center}
+.steps h3{margin-bottom:.2em}.steps p{margin:0;color:var(--muted)}
+/* contact */
+.contact{background:var(--navy)}
+.contact h2,.contact p,.contact label{color:#fff}.contact .muted{color:#B5C3D3}
+.cgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+.links{list-style:none;padding:0;margin:24px 0 0}.links li{margin-bottom:10px}.links a{color:#fff}
+form{display:grid;gap:16px}
+label{font-weight:600;font-size:.93rem;display:block;margin-bottom:6px}
+input,textarea,select{width:100%;font:inherit;padding:12px 14px;border-radius:8px;border:1.5px solid #3A4B62;background:#0B1522;color:#fff}
+textarea{min-height:150px;resize:vertical}
+.hint{font-size:.88rem;color:#B5C3D3;margin:0}
+footer{background:#0B1522;color:#93A3B6;padding:26px 0;font-size:.9rem}
+@media (max-width:860px){
+  section{padding:64px 0}
+  .about,.case,.cgrid{grid-template-columns:1fr;gap:32px}
+  .menu{display:block}
+  nav ul{display:none;position:absolute;top:68px;left:0;right:0;background:var(--navy);flex-direction:column;padding:12px 24px 20px;gap:14px;border-top:1px solid #24344A}
+  nav ul.open{display:flex}
+  .nav-cta{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- NAVIGATION: edit labels/links here -->
+<header>
+  <div class="wrap"><nav aria-label="Main">
+    <a class="brand" href="#top">Tabish Khan</a>
+    <button class="menu" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#approach">Approach</a></li>
+    </ul>
+    <a class="btn nav-cta" href="#contact">Start an enquiry</a>
+  </nav></div>
+</header>
+
+<main id="main">
+
+<!-- 1. HERO -->
+<section class="hero" id="top" data-section="hero">
+  <div class="wrap">
+    <!-- Availability label: shows only if HERO.availability is set in the script -->
+    <p class="avail" id="avail" hidden></p>
+    <p class="eyebrow">SEO Specialist &amp; Organic Growth Strategist</p>
+    <h1>Helping Businesses Grow <span class="hl">Organic Traffic</span>, Improve <span class="hl">Search Visibility</span> &amp; Generate <span class="hl">Qualified Leads</span> Through SEO.</h1>
+    <p class="lead">I help businesses build sustainable organic growth through strategic SEO, technical optimization, search-intent-driven content, and data-backed improvements.</p>
+    <ul class="specs" aria-label="Specializations">
+      <li>SEO Strategy &amp; Execution</li>
+      <li>Technical SEO</li>
+      <li>On-Page &amp; Content SEO</li>
+      <li>AI Search Optimization (GEO)</li>
+    </ul>
+    <div class="cta-row">
+      <a class="btn" href="#contact">Let’s Discuss Your Project</a>
+      <a class="btn ghost" href="#projects">View My Work</a>
+    </div>
+  </div>
+  <a class="scroll" href="#about" aria-label="Scroll down to the About Me section"><span>Scroll</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+</section>
+
+<!-- 2. ABOUT -->
+<section class="alt" id="about" data-section="about">
+  <div class="wrap about">
+    <div class="ph portrait" role="img" aria-label="Portrait placeholder for Tabish Khan">
+      <span id="portrait">Add your photo: set the image path in the script (CONFIG.portrait), e.g. assets/tabish.jpg</span>
+    </div>
+    <div>
+      <h2>About Me</h2>
+      <p class="sub">Building Sustainable Organic Growth Through Strategic SEO.</p>
+      <!-- EDIT: every paragraph below is plain text. Replace anything in [BRACKETS] with verified facts. -->
+      <p>I’m Tabish Khan, an SEO Specialist who helps businesses improve their search visibility and turn organic traffic into enquiries from the right customers.</p>
+      <p><span class="todo">[ADD VERIFIED EXPERIENCE: your roles, employers or clients, industries, and how long you have worked in SEO]</span></p>
+      <p>My approach to website optimization starts with how a site is built and how people search for it. I review crawlability, site structure, page experience and content together, because technical SEO and content optimization work best as a pair.</p>
+      <p>Search intent shapes every recommendation. Rather than chasing isolated keywords, I plan content around topics so a site can show depth and build topical authority on the subjects its customers care about.</p>
+      <blockquote class="philosophy" style="margin-left:0">“Good SEO makes a website easier to find, easier to trust and easier to act on.”<small>My SEO philosophy. <span class="todo">[EDIT IN YOUR OWN WORDS]</span></small></blockquote>
+      <p>Search is also changing. AI Overviews and other AI-powered discovery tools summarize answers and cite sources, so clear structure, accurate information and visible expertise matter more. I treat AI search optimization, also called Generative Engine Optimization (GEO), as an extension of solid SEO strategy rather than a replacement for it.</p>
+      <p>Above all, I connect SEO activity to business objectives. Before choosing tactics, I want to know what a valuable enquiry looks like, so the work and the reporting focus on organic growth that matters to the business.</p>
+      <ul class="chips" aria-label="Focus areas" style="margin-top:24px"><li>Search intent</li><li>Topical authority</li><li>Technical SEO</li><li>Content strategy</li><li>AI search (GEO)</li><li>Business-led reporting</li></ul>
+      
+      <dl class="facts">
+        <div><dt>Based in</dt><dd><span class="todo">[ADD LOCATION]</span></dd></div>
+        <div><dt>Languages</dt><dd><span class="todo">[ADD LANGUAGES]</span></dd></div>
+        <div><dt>Certifications and education</dt><dd><span class="todo">[ADD ONLY WHAT YOU CAN DOCUMENT]</span></dd></div>
+        <div><dt>Working with clients</dt><dd><span class="todo">[ADD HOW YOU WORK: REMOTE, RETAINER, PROJECT]</span></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 3. EXPERTISE -->
+<section id="expertise" data-section="expertise">
+  <div class="wrap">
+    <h2>My SEO Expertise</h2>
+    <p class="muted">A strategic combination of technical optimization, search-intent-driven content, performance analysis, and sustainable organic growth.</p>
+    <!-- Cards are generated from the EXPERTISE list in the script (text, icons, cards). -->
+    <div class="grid" id="xgrid"></div>
+  </div>
+</section>
+
+<!-- 4. PROJECTS: edit the PROJECTS array in the script below -->
+<section class="alt" id="projects" data-section="projects">
+  <div class="wrap">
+    <h2>Selected SEO Projects &amp; Case Studies</h2>
+    <p class="muted">A closer look at SEO strategies, website analysis, optimization work, and practical projects focused on improving search visibility and organic performance.</p>
+    <div id="cases"></div>
+    <dialog id="case" aria-labelledby="dt"></dialog>
+  </div>
+</section>
+
+<!-- 5. TOOLS: delete any tool you don't actually use -->
+<section id="tools" data-section="tools">
+  <div class="wrap">
+    <h2>Tools I Work With</h2>
+    <p class="muted">The tools I use to research, analyze, monitor, and improve organic search performance.</p>
+    <!-- Tool cards come from the TOOLS list in the script. -->
+    <div class="tgrid" id="toolgrid"></div>
+    
+    
+    
+    
+    
+  </div>
+</section>
+
+<!-- 6. PROCESS -->
+<section class="alt" id="process" data-section="process">
+  <div class="wrap">
+    <h2>My SEO Working Process</h2>
+    <p class="muted">A structured approach to understanding website performance, identifying growth opportunities, implementing strategic improvements, and measuring meaningful results.</p>
+    <!-- Steps are generated from the PROCESS list in the script. -->
+    <ol class="tl" id="timeline"></ol>
+  </div>
+</section>
+
+<!-- 7. APPROACH -->
+<section id="approach" data-section="approach">
+  <div class="wrap">
+    <div class="apx">
+      <div class="aleft">
+        <h2>My Approach to SEO</h2>
+        <p class="sub">SEO That Prioritizes Users, Search Intent, and Sustainable Business Growth.</p>
+        <!-- EDIT: these paragraphs and the closing statement are plain text. -->
+        <p>I treat SEO as a long-term investment in a website’s quality rather than a set of tricks. The aim is a site that people can find, understand and trust, which is also what search engines, including AI-powered search, try to surface.</p>
+        <p>That means decisions backed by evidence, honest communication about what is and is not known, and priorities tied to what the business actually needs.</p>
+        <p class="closing">No guaranteed rankings and no shortcuts. Just clear thinking, careful work and honest reporting.</p>
+      </div>
+      <!-- Principle cards come from the PRINCIPLES list in the script. -->
+      <div class="pgrid2" id="pgrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. CONTACT -->
+<section class="contact" id="contact" data-section="contact">
+  <div class="wrap cgrid">
+    <div class="cinfo">
+      <h2>Let’s Grow Your Organic Visibility.</h2>
+      <p>Looking for an SEO specialist who understands search engines, users, and the evolving AI search landscape?</p>
+      <p class="muted">Let’s discuss your website, understand your business goals, and identify opportunities for sustainable organic growth.</p>
+      <!-- Contact details come from CONFIG (email, linkedin, whatsapp) in the script. -->
+      <ul class="links" id="clinks"></ul>
+    </div>
+    <form id="enq" aria-label="Project enquiry" novalidate>
+      <div><label for="n">Full Name</label><input id="n" name="name" autocomplete="name" required aria-describedby="err-name"><p class="fe" id="err-name"></p></div>
+      <div><label for="e">Business Email</label><input id="e" name="email" type="email" autocomplete="email" required aria-describedby="err-email"><p class="fe" id="err-email"></p></div>
+      <div><label for="w">Website URL</label><input id="w" name="site" inputmode="url" autocomplete="url" placeholder="https://example.com" aria-describedby="err-site"><p class="fe" id="err-site"></p></div>
+      <div><label for="ptype">Project Type</label><select id="ptype" name="type" required aria-describedby="err-type"></select><p class="fe" id="err-type"></p></div>
+      <div><label for="m">Tell Me About Your Project</label><textarea id="m" name="message" required aria-describedby="err-message"></textarea><p class="fe" id="err-message"></p></div>
+      <button class="btn" type="submit" id="fsend">Send Project Enquiry</button>
+      <div id="fstatus" class="fstatus" role="status" aria-live="polite"></div>
+      <p class="hint" id="fhint"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><strong>Tabish Khan | SEO Specialist</strong><p>© <span id="yr"></span> Tabish Khan. All rights reserved.</p></div>
+    <!-- EDIT: footer navigation links -->
+    <nav aria-label="Footer"><ul>
+      <li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#projects">Projects</a></li><li><a href="#tools">Tools</a></li><li><a href="#process">Process</a></li><li><a href="#approach">Approach</a></li><li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <!-- Social links come from the SOCIAL list in the script. -->
+    <ul id="social" aria-label="Social profiles"></ul>
+  </div>
+</footer>
+
+<script>
+/* ===== CONFIG: edit your real details here ===== */
+const CONFIG = {
+  email: "[ADD-EMAIL]@example.com",           // used by the contact form and links
+  linkedin: "",                                // e.g. https://www.linkedin.com/in/your-profile
+  whatsapp: "",                                // e.g. https://wa.me/91XXXXXXXXXX
+  portrait: ""                                 // e.g. "assets/tabish.jpg"
+};
+/* ===== EXPERTISE: edit titles, items, notes. icon = inner SVG markup (24x24 line icons). ===== */
+const EXPERTISE = [
+  {title:"SEO Strategy", icon:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>', items:["Keyword research","Search intent analysis","Topical authority development","Competitor analysis","Content planning","Organic growth strategy"]},
+  {title:"Technical SEO", icon:'<path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>', items:["Website crawling","Indexing analysis","Crawlability","Site architecture","Core Web Vitals","Structured data","Technical SEO audits"]},
+  {title:"On-Page SEO", icon:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/>', items:["Content optimization","Metadata","Heading structure","Internal linking","Keyword mapping","Search intent alignment"]},
+  {title:"AI SEO / GEO", icon:'<circle cx="6" cy="12" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 11l8-4M8 13l8 4"/>', items:["Entity optimization","Content discoverability","AI search visibility","Structured content","Generative Engine Optimization"], note:"Focused on clarity, structure and discoverability. No AI citation or ranking outcomes are promised."},
+  {title:"SEO Analytics", icon:'<path d="M4 20h16M7 20v-7M12 20V6M17 20v-10"/>', items:["Google Search Console","GA4","Organic search performance analysis","Keyword monitoring","Reporting","Data interpretation"]},
+  {title:"Off-Page SEO", icon:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>', items:["Backlink analysis","Link acquisition strategy","Digital authority","Competitor backlink research","Link profile evaluation"]}
+];
+/* ===== PROCESS: edit steps, text and icons (icon = inner SVG markup, 24x24 line icon). ===== */
+const PROCESS = [
+  {title:"Website Analysis & SEO Audit", text:"Understand the website’s current condition, technical health, search visibility, and potential opportunities.", icon:'<circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/>'},
+  {title:"Keyword & Search Intent Research", text:"Identify relevant search queries, understand user intent, research competitors, and develop keyword clusters.", icon:'<path d="M4 7h16M4 12h8M4 17h5"/><circle cx="17" cy="15" r="3"/><path d="M19.2 17.2L21 19"/>'},
+  {title:"Technical & On-Page Optimization", text:"Improve crawlability, indexability, site structure, internal linking, metadata, and content relevance.", icon:'<path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>'},
+  {title:"Content & Topical Authority Development", text:"Develop useful content, strengthen topic coverage, optimize existing pages, and build relevant internal connections.", icon:'<circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M12 7v4M12 11l-6 5M12 11l6 5"/>'},
+  {title:"Performance Monitoring & Continuous Improvement", text:"Monitor organic performance, evaluate available data, identify opportunities, and refine the SEO strategy.", icon:'<path d="M3 12h4l3-7 4 14 3-7h4"/>'}
+];
+/* ===== PRINCIPLES (My Approach to SEO): edit title, text, icon. ===== */
+const PRINCIPLES = [
+  {title:"Data-Driven Decisions", text:"SEO decisions should be supported by research, available performance data, and meaningful analysis.", icon:'<path d="M4 19V5M4 19h16M8 15l3-4 3 2 4-6"/>'},
+  {title:"User-First Optimization", text:"Create content and website experiences that genuinely address user needs and search intent.", icon:'<circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/>'},
+  {title:"Sustainable SEO Practices", text:"Prioritize long-term website quality rather than shortcuts or manipulative ranking tactics.", icon:'<path d="M12 21v-9M12 12c0-4-3-6-7-6 0 4 3 6 7 6zM12 14c0-3 2-5 6-5 0 3-2 5-6 5z"/>'},
+  {title:"Transparent Communication", text:"Explain the strategy, implementation priorities, progress, and limitations clearly.", icon:'<path d="M4 5h16v11H9l-5 4V5z"/>'},
+  {title:"Business-Focused Strategy", text:"Connect organic search activities with relevant business objectives and qualified audience needs.", icon:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 13h18"/>'},
+  {title:"Continuous Improvement", text:"Monitor performance, evaluate changes, and improve strategies based on evidence.", icon:'<path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/>'}
+];
+/* ===== CONTACT FORM: choose where enquiries go.
+   mode "mailto": opens the visitor's email app addressed to CONFIG.email. Nothing is sent automatically.
+   mode "endpoint": POSTs JSON to a form service or your own backend (set endpoint, e.g. a Formspree URL).
+   Note: endpoint mode works once the site runs on your own hosting. A published claude.ai page blocks requests to other sites. ===== */
+const FORM_CONFIG = {
+  mode:"mailto",
+  endpoint:"",
+  projectTypes:["SEO audit","Technical SEO","Content SEO & strategy","AI search optimization (GEO)","Ongoing SEO consulting","Other"]
+};
+/* ===== FOOTER SOCIAL LINKS: empty urls are hidden. ===== */
+const SOCIAL = [
+  {label:"LinkedIn", url:CONFIG.linkedin},
+  {label:"WhatsApp", url:CONFIG.whatsapp},
+  {label:"X (Twitter)", url:""}
+];
+/* ===== TOOLS: add, remove or reorder. Set show:false to hide one. Only list tools you really use.
+   logo: path to the OFFICIAL logo file from the brand's press or brand page, e.g. "assets/logos/ahrefs.svg".
+   Without a logo, a neutral icon is shown (no fake logos). ===== */
+const TOOLS = [
+  {name:"Google Search Console", desc:"Monitor search performance, indexing and issues reported by Google.", logo:""},
+  {name:"Google Analytics 4", desc:"Analyze organic traffic, engagement and conversions.", logo:""},
+  {name:"Ahrefs", desc:"Backlink analysis, keyword research and competitor research.", logo:""},
+  {name:"Semrush", desc:"Keyword research, competitor analysis and site audits.", logo:""},
+  {name:"Screaming Frog SEO Spider", desc:"Crawl websites to find technical and on-page issues.", logo:""},
+  {name:"Google Keyword Planner", desc:"Explore keyword ideas and search volume estimates.", logo:""},
+  {name:"Google PageSpeed Insights", desc:"Measure page performance and Core Web Vitals.", logo:""}
+];
+/* ===== PROJECTS: category = "client" | "audit" | "content". Replace every [ADD ...] with verified facts.
+   thumb = card image path (e.g. "assets/p1-thumb.jpg"). evidence[].img = screenshot path.
+   evidence[].type = gsc | ga4 | audit | keywords | beforeafter. Leave img "" to show the placeholder.
+   Duplicate a mk(...) line to add a project, delete one to remove it. ===== */
+const A = t => `[ADD ${t}]`;
+const R = labels => labels.map(l => [l, A(l.toUpperCase())]);
+const CATS = {
+  client:{title:"Client SEO Projects", label:"Client SEO project"},
+  audit:{title:"Technical SEO Audits", label:"Independent audit"},
+  content:{title:"Content SEO & Strategy Projects", label:"Content SEO & strategy"}
+};
+const EVIDENCE = {
+  gsc:["Google Search Console performance report","16/9"],
+  ga4:["Google Analytics 4 organic search report","16/9"],
+  audit:["Technical SEO audit","4/3"],
+  keywords:["Keyword research spreadsheet","16/10"],
+  beforeafter:["Website before and after comparison","3/2"]
+};
+const mk = (category, id, extra) => Object.assign({category, id, title:A("PROJECT NAME"), industry:A("INDUSTRY"), summary:A("SHORT PROJECT DESCRIPTION"), thumb:"", meta:{}, overview:A("PROJECT OVERVIEW"), challenge:A("INITIAL CHALLENGE"), research:R(["Research and analysis"]), strategy:A("SEO STRATEGY"), implementation:A("WHAT YOU IMPLEMENTED"), results:A("VERIFIED RESULTS, ONLY IF YOU CAN EVIDENCE THEM"), learnings:A("KEY LEARNINGS"), evidence:[]}, extra);
+const PROJECTS = [
+  mk("client", "client-1", {meta:{"Website URL":A("URL"), "My role":A("YOUR ROLE"), "Project duration":A("DURATION"), "Available evidence":A("WHAT EVIDENCE YOU HAVE")}, evidence:[{type:"gsc",img:""},{type:"ga4",img:""},{type:"beforeafter",img:""}]}),
+  mk("audit", "audit-1", {note:"Independent audit. No client implementation is claimed unless verified.", meta:{"Website URL":A("URL"), "Audit date":A("DATE")}, research:R(["Website overview","Crawlability analysis","Indexing observations","Technical issues","Internal linking analysis","Page performance observations","Prioritized recommendations"]), evidence:[{type:"audit",img:""},{type:"audit",img:""}]}),
+  mk("content", "content-1", {meta:{"Website or topic":A("WEBSITE OR TOPIC"), "Project duration":A("DURATION")}, research:R(["Keyword research","Search intent mapping","Content gap analysis","Topical cluster development","Content optimization","Internal linking strategy","Content performance analysis"]), evidence:[{type:"keywords",img:""},{type:"gsc",img:""}]})
+];
+/* HERO: availability = short label, e.g. "Taking on new SEO projects".
+   Leave availability empty ("") to hide the label, and only set it when it is true. */
+const HERO = {availability:""};
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* Expertise cards */
+document.getElementById("xgrid").innerHTML = EXPERTISE.map(x => `<article class="card xcard"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">${x.icon}</svg></span><h3>${esc(x.title)}</h3><ul>${x.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>${x.note ? `<p class="xnote">${esc(x.note)}</p>` : ""}</article>`).join("");
+
+/* Tool cards */
+document.getElementById("toolgrid").innerHTML = TOOLS.filter(t => t.show !== false).map(t => `<article class="card tcard"><div class="logo">${t.logo ? `<img src="${esc(t.logo)}" alt="${esc(t.name)} logo" loading="lazy">` : '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg>'}</div><h3>${esc(t.name)}</h3><p>${esc(t.desc)}</p></article>`).join("");
+
+/* Project cards grouped by category, plus the detailed case study dialog */
+const PH_LABEL = "Real project evidence will be added here.";
+const evFig = e => {
+  const [name, ratio] = EVIDENCE[e.type] || ["Project evidence", "16/9"];
+  return `<figure class="ev"><div class="ph" style="aspect-ratio:${ratio}">${e.img ? `<img src="${esc(e.img)}" alt="${esc(e.alt || name)}" loading="lazy">` : `<span><b>${PH_LABEL}</b><br><small>${name}<br>Set the image path in PROJECTS</small></span>`}</div><figcaption>${name}</figcaption></figure>`;
+};
+document.getElementById("cases").innerHTML = Object.keys(CATS).map(k => {
+  const list = PROJECTS.filter(p => p.category === k);
+  if (!list.length) return "";
+  return `<div class="catblock"><h3 class="cathead">${CATS[k].title}</h3><div class="grid">${list.map(p => `<article class="card pcard"><div class="ph thumb">${p.thumb ? `<img src="${esc(p.thumb)}" alt="Screenshot of ${esc(p.title)}" loading="lazy">` : "<span>Project thumbnail or website screenshot</span>"}</div><div class="pbody"><span class="badge">${CATS[k].label}</span><h4>${esc(p.title)}</h4><p class="ind">${esc(p.industry)}</p><p>${esc(p.summary)}</p><button type="button" class="btn ghost" data-open="${p.id}">View Project</button></div></article>`).join("")}</div></div>`;
+}).join("");
+const dlg = document.getElementById("case");
+const sec = (t, body) => `<section class="dsec"><h3>${t}</h3>${body}</section>`;
+document.getElementById("cases").addEventListener("click", e => {
+  const b = e.target.closest("[data-open]");
+  if (!b) return;
+  const p = PROJECTS.find(x => x.id === b.dataset.open);
+  const meta = Object.entries(p.meta).map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
+  dlg.innerHTML = `<div class="dhead"><div><span class="badge">${CATS[p.category].label}</span><h2 id="dt">${esc(p.title)}</h2><p class="ind">${esc(p.industry)}</p></div><button type="button" class="dclose" data-close>Close</button></div><div class="dbody">`
+    + sec("Project Overview", `<p>${esc(p.overview)}</p>${p.note ? `<p class="note">${esc(p.note)}</p>` : ""}${meta ? `<dl class="facts">${meta}</dl>` : ""}`)
+    + sec("Initial Challenge", `<p>${esc(p.challenge)}</p>`)
+    + sec("Research &amp; Analysis", `<dl class="rl">${p.research.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`)
+    + sec("SEO Strategy", `<p>${esc(p.strategy)}</p>`)
+    + sec("Implementation", `<p>${esc(p.implementation)}</p>`)
+    + sec("Screenshots &amp; Evidence", `<div class="evgrid">${p.evidence.map(evFig).join("")}</div>`)
+    + sec("Verified Results", `<p>${esc(p.results)}</p>`)
+    + sec("Key Learnings", `<p>${esc(p.learnings)}</p>`)
+    + `</div>`;
+  dlg.showModal();
+});
+dlg.addEventListener("click", e => { if (e.target === dlg || e.target.closest("[data-close]")) dlg.close(); });
+
+const isSet = v => v && !String(v).includes("[ADD");
+const ph = t => `<span class="todo">[ADD ${t}]</span>`;
+const ICO = i => `<svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg>`;
+
+/* Process timeline and approach principles */
+document.getElementById("timeline").innerHTML = PROCESS.map((s, i) => `<li><span class="ico2">${ICO(s.icon)}</span><span class="stepno">Step ${String(i + 1).padStart(2, "0")}</span><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></li>`).join("");
+document.getElementById("pgrid").innerHTML = PRINCIPLES.map(p => `<article class="card pc xcard"><span class="ico">${ICO(p.icon)}</span><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p></article>`).join("");
+
+/* Contact details and footer social links */
+document.getElementById("clinks").innerHTML =
+  `<li><span class="lbl">Email</span>${isSet(CONFIG.email) ? `<a href="mailto:${esc(CONFIG.email)}">${esc(CONFIG.email)}</a>` : ph("EMAIL")}</li>`
+  + `<li><span class="lbl">LinkedIn</span>${isSet(CONFIG.linkedin) ? `<a href="${esc(CONFIG.linkedin)}" rel="noopener">View profile</a>` : ph("LINKEDIN URL")}</li>`
+  + `<li><span class="lbl">WhatsApp</span>${isSet(CONFIG.whatsapp) ? `<a href="${esc(CONFIG.whatsapp)}" rel="noopener">Message me on WhatsApp</a>` : ph("WHATSAPP LINK")}</li>`;
+const soc = SOCIAL.filter(s => isSet(s.url));
+document.getElementById("social").innerHTML = soc.length ? soc.map(s => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.label)}</a></li>`).join("") : `<li>${ph("SOCIAL PROFILE LINKS")}</li>`;
+
+if (CONFIG.portrait) document.getElementById("portrait").outerHTML = `<img src="${esc(CONFIG.portrait)}" alt="Portrait of Tabish Khan, SEO Specialist" loading="lazy" decoding="async">`;
+
+/* Enquiry form: validation, states and submission (see FORM_CONFIG) */
+const form = document.getElementById("enq"), fstatus = document.getElementById("fstatus"), fsend = document.getElementById("fsend");
+document.getElementById("ptype").innerHTML = '<option value="">Select a project type</option>' + FORM_CONFIG.projectTypes.map(t => `<option>${esc(t)}</option>`).join("");
+document.getElementById("fhint").textContent = FORM_CONFIG.mode === "endpoint" ? "I will reply to your enquiry by email." : "Submitting opens your email app with your enquiry ready to send. Nothing is sent until you press send there.";
+const show = (kind, msg) => { fstatus.className = "fstatus " + kind; fstatus.textContent = msg; };
+const RULES = {
+  name: v => v.trim().length >= 2 || "Please enter your full name.",
+  email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) || "Please enter a valid business email address.",
+  site: v => !v.trim() || /^(https?:\/\/)?([\w-]+\.)+[a-z]{2,}(\/\S*)?$/i.test(v.trim()) || "Please enter a valid website address, for example https://example.com.",
+  type: v => !!v || "Please choose a project type.",
+  message: v => v.trim().length >= 10 || "Please tell me a little about your project (at least 10 characters)."
+};
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  let ok = true, first = null;
+  for (const [k, rule] of Object.entries(RULES)) {
+    const el = form.elements[k], res = rule(el.value), err = document.getElementById("err-" + k);
+    if (res !== true) { ok = false; err.textContent = res; el.setAttribute("aria-invalid", "true"); first = first || el; }
+    else { err.textContent = ""; el.removeAttribute("aria-invalid"); }
+  }
+  if (!ok) { show("error", "Please check the highlighted fields and try again."); first.focus(); return; }
+  const d = Object.fromEntries(new FormData(form));
+  if (d.site && !/^https?:\/\//i.test(d.site)) d.site = "https://" + d.site;
+  if (FORM_CONFIG.mode === "endpoint") {
+    if (!FORM_CONFIG.endpoint) { show("error", "The enquiry form is not connected yet. Please use the email or WhatsApp links instead."); return; }
+    fsend.disabled = true; show("info", "Sending your enquiry...");
+    try {
+      const r = await fetch(FORM_CONFIG.endpoint, {method:"POST", headers:{"Accept":"application/json", "Content-Type":"application/json"}, body:JSON.stringify(d)});
+      if (!r.ok) throw new Error("bad response");
+      form.reset(); show("success", "Thank you. Your enquiry has been sent.");
+    } catch (_) { show("error", "Sorry, your enquiry could not be sent. Please try again or contact me by email."); }
+    fsend.disabled = false; return;
+  }
+  if (!isSet(CONFIG.email)) { show("error", "Direct contact is not available yet. Please try again later."); return; }
+  const body = `${d.message}\n\nName: ${d.name}\nEmail: ${d.email}\nWebsite: ${d.site || "-"}\nProject type: ${d.type}`;
+  location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent("SEO project enquiry: " + d.type)}&body=${encodeURIComponent(body)}`;
+  show("success", "Your email app should now open with your enquiry ready. Nothing is sent until you press send there.");
+});
+
+
+/* Mobile menu */
+const mb = document.querySelector(".menu"), ml = document.getElementById("menu");
+mb.addEventListener("click", () => { const o = ml.classList.toggle("open"); mb.setAttribute("aria-expanded", o); });
+ml.addEventListener("click", e => { if (e.target.tagName === "A") { ml.classList.remove("open"); mb.setAttribute("aria-expanded", false); } });
+document.getElementById("yr").textContent = new Date().getFullYear();
+if (HERO.availability) { const av = document.getElementById("avail"); av.textContent = HERO.availability; av.hidden = false; }
+/* ===== SECTIONS: set one to false to hide that section and every link pointing to it. ===== */
+const SECTIONS = {about:true, expertise:true, projects:true, tools:true, process:true, approach:true, contact:true};
+Object.entries(SECTIONS).forEach(([id, on]) => {
+  if (on) return;
+  document.querySelectorAll(`[data-section="${id}"]`).forEach(s => s.hidden = true);
+  document.querySelectorAll(`a[href="#${id}"]`).forEach(a => (a.closest("li") || a).hidden = true);
+});
+
+/* Sticky header shadow, Escape closes the mobile menu, active nav link, reveal animations.
+   Reveal classes are added here at the end, so content is never hidden if something above fails. */
+const siteHeader = document.querySelector("header");
+addEventListener("scroll", () => siteHeader.classList.toggle("scrolled", scrollY > 8), {passive:true});
+document.addEventListener("keydown", e => { if (e.key === "Escape" && ml.classList.contains("open")) { ml.classList.remove("open"); mb.setAttribute("aria-expanded", "false"); mb.focus(); } });
+const navLinks = [...document.querySelectorAll('nav[aria-label="Main"] ul a')];
+if ("IntersectionObserver" in window) {
+  const spy = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) navLinks.forEach(a => a.getAttribute("href") === "#" + en.target.id ? a.setAttribute("aria-current", "location") : a.removeAttribute("aria-current")); }), {rootMargin:"-45% 0px -50% 0px"});
+  document.querySelectorAll("main section[id]:not([hidden])").forEach(s => spy.observe(s));
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    let n = 0;
+    document.querySelectorAll(".hero .avail:not([hidden]), .eyebrow, .hero h1, .hero .lead, .specs li, .cta-row, .scroll").forEach(el => { el.classList.add("hx"); el.style.setProperty("--i", n++); });
+    const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); setTimeout(() => en.target.classList.remove("rv", "in"), 1400); } }), {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+    document.querySelectorAll("main section:not(.hero) h2, main section:not(.hero) .wrap > p.muted, .sub, .card, .tl li, .about > *, .aleft, .cathead, .cinfo, #enq").forEach(el => { el.style.setProperty("--i", Math.min([...el.parentNode.children].indexOf(el), 5)); el.classList.add("rv"); io.observe(el); });
+  }
+}
+</script>
+</body>
+</html>
